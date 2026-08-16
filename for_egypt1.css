@@ -1,0 +1,678 @@
+/* =========================
+   إعدادات عامة
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    background: #0f172a;
+    color: #ffffff;
+
+    direction: rtl;
+    text-align: right;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px 15px;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   الهيدر
+========================= */
+
+header {
+    width: 100%;
+    max-width: 500px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 25px;
+}
+
+
+/* =========================
+   اللوجو
+========================= */
+
+.logo {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img {
+    width: 210px;
+    height: 210px;
+
+    max-width: 70vw;
+    max-height: 70vw;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================
+   القائمة
+========================= */
+
+nav {
+    width: 100%;
+}
+
+nav ul {
+    width: 100%;
+
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+}
+
+
+/* =========================
+   الخانات
+========================= */
+
+nav li {
+    width: 100%;
+}
+
+
+/* =========================
+   الأزرار والروابط
+========================= */
+
+nav a,
+nav details {
+    width: 100%;
+
+    background: #1e293b;
+
+    border: 2px solid #334155;
+
+    border-radius: 14px;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.30);
+
+    transition:
+        0.25s ease;
+
+    overflow: hidden;
+}
+
+
+/* الروابط */
+
+nav a {
+    min-height: 60px;
+
+    padding: 16px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    text-align: center;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   أزرار Details
+========================= */
+
+nav details {
+    cursor: pointer;
+}
+
+
+/* عنوان الزر */
+
+nav summary {
+    width: 100%;
+    min-height: 60px;
+
+    padding: 16px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #ffffff;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    list-style: none;
+
+    user-select: none;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* إزالة السهم */
+
+nav summary::-webkit-details-marker {
+    display: none;
+}
+
+nav summary::marker {
+    display: none;
+}
+
+
+/* =========================
+   تأثير المرور
+========================= */
+
+nav a:hover,
+nav details:hover {
+    background: #facc15;
+
+    border-color: #facc15;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 18px rgba(0, 0, 0, 0.40);
+}
+
+nav a:hover {
+    color: #0f172a;
+}
+
+nav details:hover summary {
+    color: #0f172a;
+}
+
+
+/* =========================
+   عند فتح الزر
+========================= */
+
+nav details[open] {
+    border-color: #facc15;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.40);
+}
+
+nav details[open] summary {
+    background: #facc15;
+
+    color: #0f172a;
+}
+
+
+/* =========================
+   محتوى For Egypt
+========================= */
+
+.about {
+    width: 100%;
+
+    background: #1e293b;
+
+    border-top: 2px solid #334155;
+
+    padding: 20px;
+
+    color: #cbd5e1;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    text-align: right;
+
+    white-space: pre-line;
+
+    overflow-wrap: break-word;
+}
+
+.about p {
+    margin: 0;
+
+    color: #cbd5e1;
+
+    white-space: pre-line;
+}
+
+
+/* =========================
+   محتوى التفاصيل الإضافي
+========================= */
+
+.dropdown-content {
+    width: 100%;
+
+    background: #1e293b;
+
+    border-top: 2px solid #334155;
+
+    padding: 20px;
+
+    color: #cbd5e1;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    text-align: right;
+
+    white-space: pre-line;
+}
+
+
+/* =========================
+   الضغط على الهاتف
+========================= */
+
+nav a:active,
+nav details:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================
+   الهاتف
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        min-height: 100vh;
+
+        padding:
+            20px
+            12px
+            30px;
+    }
+
+    header {
+        max-width: 100%;
+
+        gap: 20px;
+    }
+
+    .logo img {
+        width: 170px;
+        height: 170px;
+
+        max-width: 60vw;
+        max-height: 60vw;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a,
+    nav summary {
+        min-height: 56px;
+
+        padding: 15px;
+
+        font-size: 17px;
+    }
+
+    .about,
+    .dropdown-content {
+        padding: 16px;
+
+        font-size: 14px;
+
+        line-height: 1.8;
+    }
+}
+
+
+/* =========================
+   الهواتف الصغيرة
+========================= */
+
+@media (max-width: 380px) {
+
+    body {
+        padding:
+            15px
+            10px
+            25px;
+    }
+
+    .logo img {
+        width: 145px;
+        height: 145px;
+    }
+
+    nav a,
+    nav summary {
+        min-height: 53px;
+
+        padding: 14px 10px;
+
+        font-size: 16px;
+    }
+
+    .about,
+    .dropdown-content {
+        padding: 14px;
+
+        font-size: 13px;
+    }
+}
+
+
+/* =========================
+   الكمبيوتر والشاشات الكبيرة
+========================= */
+
+@media (min-width: 900px) {
+
+    header {
+        max-width: 520px;
+    }
+
+    .logo img {
+        width: 220px;
+        height: 220px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a,
+    nav summary {
+        font-size: 19px;
+    }
+}
+nav a,
+nav details {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple {
+    position: absolute;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.35);
+
+    transform: scale(0);
+
+    animation: ripple-animation 0.6s linear;
+
+    pointer-events: none;
+}
+
+@keyframes ripple-animation {
+
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+
+}
+
+.button-clicked {
+    transform: scale(0.97) !important;
+}
+.committee,
+.definition details {
+    width: 100%;
+
+    background: #1e293b;
+
+    border: 2px solid #334155;
+
+    border-radius: 14px;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.30);
+
+    overflow: hidden;
+
+    transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.2s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* زر لجان الأسرة */
+
+.committee {
+    min-height: 60px;
+
+    padding: 16px 20px;
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    text-align: center;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* أزرار OC / PR / HR وغيرها */
+
+.definition details > summary {
+    width: 100%;
+
+    min-height: 60px;
+
+    padding: 16px 20px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    list-style: none;
+
+    position: relative;
+
+    overflow: hidden;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* إزالة السهم */
+
+.definition details > summary::-webkit-details-marker {
+    display: none;
+}
+
+.definition details > summary::marker {
+    display: none;
+}
+
+
+/* =========================
+   تأثير Hover
+========================= */
+
+.committee:hover,
+.definition details:hover {
+    background: #facc15;
+
+    border-color: #facc15;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.40);
+}
+
+.committee:hover,
+.definition details:hover > summary {
+    color: #0f172a;
+}
+
+
+/* =========================
+   عند فتح اللجنة
+========================= */
+
+.definition details[open] {
+    border-color: #facc15;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.40);
+}
+
+.definition details[open] > summary {
+    background: #facc15;
+
+    color: #0f172a;
+}
+
+
+/* =========================
+   محتوى اللجنة
+========================= */
+
+.definition details > div {
+    width: 100%;
+
+    background: #1e293b;
+
+    border-top: 2px solid #334155;
+
+    padding: 20px;
+
+    color: #cbd5e1;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    text-align: right;
+}
+
+.definition details p {
+    color: #cbd5e1;
+
+    margin: 0;
+
+    white-space: pre-line;
+}
+
+
+/* =========================
+   Ripple
+========================= */
+
+.ripple {
+    position: absolute;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.35);
+
+    transform: scale(0);
+
+    animation: ripple-animation 0.6s linear;
+
+    pointer-events: none;
+}
+
+@keyframes ripple-animation {
+
+    to {
+        transform: scale(4);
+
+        opacity: 0;
+    }
+}
+
+
+/* تأثير الضغط */
+
+.button-clicked {
+    transform: scale(0.97) !important;
+}
+
+
+/* =========================
+   الموبايل
+========================= */
+
+@media (max-width: 600px) {
+
+    .committee,
+    .definition details > summary {
+        min-height: 56px;
+
+        padding: 15px;
+
+        font-size: 17px;
+    }
+
+    .definition details > div {
+        padding: 16px;
+
+        font-size: 14px;
+
+        line-height: 1.8;
+    }
+}
